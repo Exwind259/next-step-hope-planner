@@ -1,0 +1,38 @@
+NEXT STEP · ASSET CREDITS
+Classroom demo. Everything below is stored in this folder and loaded locally.
+
+PHOTOGRAPHS
+Unsplash License — https://unsplash.com/license
+Free to use, including for this classroom project. Attribution is not required by the license; names are listed when the photo page identifies them. Files were downloaded once and are not fetched at runtime.
+
+dist/media/path-light.jpg
+  Unsplash photo-1441974231531-c6227db76b6e
+  A forest path in morning light. Used as the darkened home atmosphere.
+  https://unsplash.com/photos/1441974231531-c6227db76b6e
+
+dist/media/notebook.jpg
+  Unsplash photo-1455390582262-044cdead277a
+  A pen writing on paper. Used in the home display frame.
+  https://unsplash.com/photos/1455390582262-044cdead277a
+
+dist/media/study.jpg
+  Unsplash photo-1434030216411-0b793f4b4173
+  Writing a plan at a desk. Used in the lower home band.
+  https://unsplash.com/photos/1434030216411-0b793f4b4173
+
+dist/media/lamp.jpg
+  Unsplash photo-1519710164239-da123dc03ef4
+  A quiet room with a lamp and a table. Used behind the action card.
+  https://unsplash.com/photos/1519710164239-da123dc03ef4
+
+TYPE
+Fraunces and Outfit, Latin subsets, SIL Open Font License 1.1.
+Downloaded as woff2 from the Google Fonts files and stored in dist/fonts/.
+Chinese and Japanese text uses the device’s own fonts (PingFang, Microsoft YaHei, WenQuanYi, Noto Sans CJK). Those faces are not bundled.
+
+ORIGINAL GRAPHICS
+dist/media/twin-paths.svg and dist/favicon-stage.svg were drawn for this project.
+The particle field and scene transitions in dist/motion.js are original and have no library.
+
+NOT INCLUDED
+No Flighty or Marble Imaging logos, screenshots, aircraft marks, award badges, or flight copy.
